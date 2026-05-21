@@ -1,0 +1,94 @@
+Last login: Wed Nov 27 15:07:17 on console
+
+The default interactive shell is now zsh.
+To update your account to use zsh, please run `chsh -s /bin/zsh`.
+For more details, please visit https://support.apple.com/kb/HT208050.
+Vaibhavs-MacBook-Air:~ vaibhavbhadrachalam$ cd /Users/vaibhavbhadrachalam/Desktop/CSI\ 2110/assignments/p2_300363724/HashTable 
+Vaibhavs-MacBook-Air:HashTable vaibhavbhadrachalam$ javac Main.java
+Vaibhavs-MacBook-Air:HashTable vaibhavbhadrachalam$ java Main < input1.txt
+6
+port
+starboard
+port
+starboard
+port
+starboard
+Vaibhavs-MacBook-Air:HashTable vaibhavbhadrachalam$ java Main < input2.txt
+6
+port
+starboard
+port
+starboard
+port
+starboard
+
+6
+port
+starboard
+port
+starboard
+port
+starboard
+Vaibhavs-MacBook-Air:HashTable vaibhavbhadrachalam$ java Main < input3.txt
+6
+port
+starboard
+port
+starboard
+port
+starboard
+
+0
+Vaibhavs-MacBook-Air:HashTable vaibhavbhadrachalam$ java Main < input4.txt
+6
+port
+starboard
+port
+starboard
+port
+starboard
+
+0
+
+0
+
+2
+port
+starboard
+
+7
+port
+port
+port
+port
+port
+port
+starboard
+Vaibhavs-MacBook-Air:HashTable vaibhavbhadrachalam$ java Main < input5.txt
+20
+port
+port
+port
+port
+port
+port
+port
+port
+port
+port
+starboard
+starboard
+starboard
+starboard
+starboard
+starboard
+starboard
+starboard
+starboard
+starboard
+Vaibhavs-MacBook-Air:HashTable vaibhavbhadrachalam$ java Main < input1.txt > output1.txt
+Vaibhavs-MacBook-Air:HashTable vaibhavbhadrachalam$ java Main < input2.txt > output2.txt
+Vaibhavs-MacBook-Air:HashTable vaibhavbhadrachalam$ < input3.txt > output3.txt
+Vaibhavs-MacBook-Air:HashTable vaibhavbhadrachalam$ < input4.txt > output4.txt
+Vaibhavs-MacBook-Air:HashTable vaibhavbhadrachalam$ < input5.txt > output5.txt
+Vaibhavs-MacBook-Air:HashTable vaibhavbhadrachalam$ 
